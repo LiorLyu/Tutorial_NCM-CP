@@ -6,6 +6,25 @@
 
 数据集来自一次真实的 **DTCO flow**。本目录以 **N 型器件的 IV 特性** 作为示例（`n_iv.csv`），包含几何/工艺参数、偏置以及 `id` / `gm` / `gds` / `y` 等列。
 
+另额外提供一份由 **HSPICE 批量仿真** 生成的大规模多工艺组合数据集，便于做数据效率 / 主动学习等实验：
+
+| 文件 | 说明 |
+|------|------|
+| `n_iv.csv` | 基础示例集（约 9k 点），快速跑通训练流程 |
+| `n_iv_multi_config.csv.xz` | HSPICE 批量仿真多配置大数据集（约 1.03M 点 / 128 组几何工艺组合；解压后与 `n_iv.csv` 同表头） |
+
+解压大数据集：
+
+```bash
+xz -dk n_iv_multi_config.csv.xz   # 得到 n_iv_multi_config.csv（约 175 MB）
+```
+
+使用方式与基础集相同，例如：
+
+```bash
+python training.py --n_iv_csv n_iv_multi_config.csv --models_dir models
+```
+
 ## 版本
 
 当前为**早期基础版本**：目前的评测指标包括R2,MAPE,MAE等。
