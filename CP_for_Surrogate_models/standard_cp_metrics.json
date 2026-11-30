@@ -1,0 +1,22 @@
+{
+  "method": "Standard Split CP (absolute residual on linear Id)",
+  "alpha": 0.1,
+  "conformal_q": 5.579443885007142e-06,
+  "n_calib": 8085,
+  "n_test": 16401,
+  "calib": {
+    "n": 8085,
+    "coverage": 0.9001855287569573,
+    "mean_width": 9.5940891099129e-06,
+    "median_width": 1.1158887770014285e-05
+  },
+  "test": {
+    "n": 16401,
+    "coverage": 0.8514724711907811,
+    "mean_width": 9.622548025354137e-06,
+    "median_width": 1.1158887770014285e-05
+  },
+  "pack": "/home/liorlyu/TCAD_proxy_CP/Tutorial/CP_for_Surrogate_models/gnn_pack.pt",
+  "split": "/home/liorlyu/TCAD_proxy_CP/Tutorial/CP_for_Surrogate_models/split_config_local_n_iv.json",
+  "note": "Matches Split CP q in paper_figs/cger_residual_normalization (absolute residual; constant interval width)."
+}

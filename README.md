@@ -1,2 +1,12 @@
 # Tutorial_NCM-CP
-Its a basic tutorial for students. It contains a baseline Neural Compact Model training script (with datasets and models) and a baseline CP framework for TCAD surrogate models (with a GNN surrogate model and baseline reference). Read readme.md for details. 
+
+Tutorials for Neural Compact Models (NCM) and Conformal Prediction (CP) on 2 nm GAAFET.
+
+| Directory | Topic |
+|-----------|--------|
+| [`Compact_Model/`](Compact_Model/) | Neural compact model training on N-type IV data |
+| [`CP_for_Surrogate_models/`](CP_for_Surrogate_models/) | Conformal Prediction baseline on a frozen GNN TCAD surrogate |
+
+> `CP_for_Surrogate_models/gnn_pack.pt.xz` 需先用 `xz -dk gnn_pack.pt.xz` 解压后再运行脚本。
+
+See each subdirectory’s `README.md` for details and how to run.
